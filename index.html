@@ -1,0 +1,200 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northline Journal | Stories for Curious Builders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <video class="site-bg-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+    <source src="assets/videos/video.mp4" type="video/mp4">
+  </video>
+  <div class="site-bg-overlay" aria-hidden="true"></div>
+  <div class="video-popup" id="introVideoPopup" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="introVideoTitle">
+    <button class="video-popup__backdrop" type="button" data-video-close aria-label="Close video popup"></button>
+    <div class="video-popup__panel">
+      <button class="video-popup__close" type="button" data-video-close aria-label="Close intro video">&times;</button>
+      <p class="video-popup__title" id="introVideoTitle">Welcome to Northline Journal</p>
+      <p class="video-popup__subtitle">Take a quick look before exploring the site.</p>
+      <video class="video-popup__player" controls muted playsinline preload="metadata">
+        <source src="assets/videos/video.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+  <header class="site-header" id="home">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">
+          <img src="assets/images/logo-mark.png" alt="Northline Journal logo" class="brand-logo">
+        </span>
+        <span>Northline Journal</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <a href="#featured">Featured</a>
+        <a href="#posts">Stories</a>
+        <a href="about.html">About</a>
+        <a href="#newsletter">Newsletter</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="breaking-strip" aria-label="Breaking news updates">
+    <div class="container breaking-inner">
+      <p class="breaking-label">Breaking News</p>
+      <div class="breaking-ticker">
+        <div class="breaking-track">
+          <span>New: Northline Journal launches redesigned About and Contact pages.</span>
+          <span>Trending: Practical frontend architecture guide remains this week's top story.</span>
+          <span>Update: Weekly digest now includes tools, career tips, and product strategy insights.</span>
+          <span>New: Northline Journal launches redesigned About and Contact pages.</span>
+          <span>Trending: Practical frontend architecture guide remains this week's top story.</span>
+          <span>Update: Weekly digest now includes tools, career tips, and product strategy insights.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Independent Tech & Culture Blog</p>
+          <h1>Big ideas, clear writing, and practical stories for modern creators.</h1>
+          <p class="hero-subtext">
+            Northline Journal publishes thoughtful articles about web development, product design, startup lessons, and creative workflows.
+          </p>
+          <a class="hero-cta" href="#posts">Explore Latest Stories</a>
+        </div>
+        <aside class="hero-panel" aria-label="Blog highlights">
+          <p class="panel-label">This Week</p>
+          <h2>Design systems that teams actually use</h2>
+          <p>How to build a system people trust without turning your UI into a rigid template.</p>
+          <ul>
+            <li>12 new posts this month</li>
+            <li>4 active categories</li>
+            <li>Weekly subscriber digest</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="featured" id="featured">
+      <div class="container featured-grid">
+        <img src="assets/images/a.png" alt="Workspace desk with notebook and laptop">
+        <article class="featured-content">
+          <p class="chip">Featured Story</p>
+          <h2>From side project to product: what changes after your first 1,000 users</h2>
+          <p>
+            Growing from zero to one thousand users forces product teams to shift from speed-only thinking to repeatable systems. This guide breaks down what to keep and what to replace.
+          </p>
+          <div class="featured-meta">
+            <span>By Rashid Zada</span>
+            <span>February 24, 2026</span>
+            <span>9 min read</span>
+          </div>
+          <a href="#posts" class="text-link">Read related stories</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="posts" id="posts">
+      <div class="container">
+        <div class="posts-head">
+          <h2>Latest Stories</h2>
+          <p id="resultsCount" class="results-count">Showing 0 stories</p>
+        </div>
+
+        <div class="toolbar" role="search">
+          <label for="searchInput" class="visually-hidden">Search blog posts</label>
+          <input type="search" id="searchInput" placeholder="Search by title, topic, or author">
+          <div class="category-filter" id="categoryFilter" aria-label="Filter by category">
+            <button class="filter-btn active" type="button" data-category="All">All</button>
+            <button class="filter-btn" type="button" data-category="Development">Development</button>
+            <button class="filter-btn" type="button" data-category="Design">Design</button>
+            <button class="filter-btn" type="button" data-category="Product">Product</button>
+            <button class="filter-btn" type="button" data-category="Career">Career</button>
+          </div>
+        </div>
+
+        <div id="postsGrid" class="posts-grid" aria-live="polite"></div>
+        <p id="emptyState" class="empty-state" hidden>No matching posts found. Try another keyword or category.</p>
+
+        <div class="load-more-wrap">
+          <button type="button" id="loadMoreBtn" class="load-more-btn">Load More Stories</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About The Blog</p>
+          <h2>Built for readers who want practical insights, not noise.</h2>
+          <p>
+            We publish clear, useful writing for engineers, designers, and product builders. Every article focuses on ideas you can test right away.
+          </p>
+        </div>
+        <ul class="about-points">
+          <li>Actionable guides with real examples</li>
+          <li>Weekly curation of tools and workflows</li>
+          <li>No clickbait, no filler, just quality writing</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <div class="container newsletter-box">
+        <h2>Join 8,000+ readers</h2>
+        <p>Get one email every Friday with our best article and three practical resources.</p>
+        <form id="newsletterForm" class="newsletter-form" novalidate>
+          <label for="emailInput" class="visually-hidden">Email address</label>
+          <input type="email" id="emailInput" placeholder="Enter your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <p id="newsletterMessage" class="newsletter-message" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <h3>Northline Journal</h3>
+        <p>Thoughtful writing about building products, teams, and digital experiences.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="#posts">Stories</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:hello@northlinejournal.com">hello@northlinejournal.com</a>
+        <span>Karachi, Pakistan</span>
+      </div>
+    </div>
+    <a
+      class="whatsapp-fab"
+      href="https://wa.me/923470983567?text=Hello%20Northline%20Journal%2C%20I%20want%20to%20connect."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat on WhatsApp"
+    >
+      <span class="whatsapp-fab__icon" aria-hidden="true">WA</span>
+      <span class="whatsapp-fab__text">WhatsApp</span>
+    </a>
+    <p class="copyright">&copy; 2026 Northline Journal. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

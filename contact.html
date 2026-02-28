@@ -1,0 +1,194 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Northline Journal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <video class="site-bg-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+    <source src="assets/videos/video.mp4" type="video/mp4">
+  </video>
+  <div class="site-bg-overlay" aria-hidden="true"></div>
+  <div class="video-popup" id="introVideoPopup" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="introVideoTitle">
+    <button class="video-popup__backdrop" type="button" data-video-close aria-label="Close video popup"></button>
+    <div class="video-popup__panel">
+      <button class="video-popup__close" type="button" data-video-close aria-label="Close intro video">&times;</button>
+      <p class="video-popup__title" id="introVideoTitle">Welcome to Northline Journal</p>
+      <p class="video-popup__subtitle">Take a quick look before exploring the site.</p>
+      <video class="video-popup__player" controls muted playsinline preload="metadata">
+        <source src="assets/videos/video.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+  <header class="site-header" id="home">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">
+          <img src="assets/images/logo-mark.png" alt="Northline Journal logo" class="brand-logo">
+        </span>
+        <span>Northline Journal</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="index.html#posts">Stories</a>
+        <a href="about.html">About</a>
+        <a href="index.html#newsletter">Newsletter</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="breaking-strip" aria-label="Breaking news updates">
+    <div class="container breaking-inner">
+      <p class="breaking-label">Breaking News</p>
+      <div class="breaking-ticker">
+        <div class="breaking-track">
+          <span>Support update: Average response time is currently under 24 hours.</span>
+          <span>Now live: WhatsApp quick-connect button is active in the footer.</span>
+          <span>Reminder: Use the contact form for partnership, guest writing, and consulting requests.</span>
+          <span>Support update: Average response time is currently under 24 hours.</span>
+          <span>Now live: WhatsApp quick-connect button is active in the footer.</span>
+          <span>Reminder: Use the contact form for partnership, guest writing, and consulting requests.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="page-hero contact-hero">
+      <div class="container page-hero-inner">
+        <p class="eyebrow">Contact Us</p>
+        <h1>Tell us what you are building and how we can help.</h1>
+        <p>
+          Reach out for collaborations, speaking requests, content partnerships, or editorial questions.
+          We usually reply within 24-48 hours.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact-main">
+      <div class="container contact-grid">
+        <article class="contact-card contact-form-card">
+          <h2>Send a Message</h2>
+          <p>Use the form below and we will get back to you shortly.</p>
+          <form id="contactForm" class="contact-form" novalidate>
+            <label for="contactName">Full Name</label>
+            <input id="contactName" name="name" type="text" placeholder="Your full name" required>
+
+            <label for="contactEmail">Email Address</label>
+            <input id="contactEmail" name="email" type="email" placeholder="you@example.com" required>
+
+            <label for="contactSubject">Subject</label>
+            <input id="contactSubject" name="subject" type="text" placeholder="What is this about?" required>
+
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="message" rows="6" placeholder="Write your message..." required></textarea>
+
+            <button type="submit" class="contact-submit">Send Message</button>
+          </form>
+          <p id="contactFormMessage" class="contact-form-message" aria-live="polite"></p>
+        </article>
+
+        <aside class="contact-card contact-info-card">
+          <h2>Contact Details</h2>
+          <div class="contact-item">
+            <h3>Email</h3>
+            <a href="mailto:hello@northlinejournal.com">hello@northlinejournal.com</a>
+          </div>
+          <div class="contact-item">
+            <h3>Location</h3>
+            <p>Karachi, Pakistan</p>
+          </div>
+          <div class="contact-item">
+            <h3>Office Hours</h3>
+            <p>Monday to Friday, 10:00 AM to 6:00 PM PKT</p>
+          </div>
+          <div class="contact-item">
+            <h3>Response Time</h3>
+            <p>Most messages are answered in one business day.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="contact-support">
+      <div class="container support-grid">
+        <article class="support-card">
+          <h3>Partnerships</h3>
+          <p>For brand partnerships and media opportunities, include your proposal details and timeline.</p>
+        </article>
+        <article class="support-card">
+          <h3>Guest Writing</h3>
+          <p>Pitch practical stories with examples, outcomes, and target audience fit.</p>
+        </article>
+        <article class="support-card">
+          <h3>Technical Help</h3>
+          <p>Ask questions about our published guides and we will point you to the best resources.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-faq">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2>Common Questions</h2>
+        </div>
+        <div class="faq-grid">
+          <article class="faq-card">
+            <h3>Do you accept guest posts?</h3>
+            <p>Yes. We prioritize original, practical content with clear examples and credible experience.</p>
+          </article>
+          <article class="faq-card">
+            <h3>Can we republish your content?</h3>
+            <p>Short excerpts are allowed with attribution. For full republication, contact us for permission.</p>
+          </article>
+          <article class="faq-card">
+            <h3>Do you provide consulting?</h3>
+            <p>We selectively support teams with editorial and content systems consulting.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Northline Journal</h3>
+        <p>Thoughtful writing about building products, teams, and digital experiences.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:hello@northlinejournal.com">hello@northlinejournal.com</a>
+        <span>Karachi, Pakistan</span>
+      </div>
+    </div>
+    <a
+      class="whatsapp-fab"
+      href="https://wa.me/923470983567?text=Hello%20Northline%20Journal%2C%20I%20want%20to%20connect."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat on WhatsApp"
+    >
+      <span class="whatsapp-fab__icon" aria-hidden="true">WA</span>
+      <span class="whatsapp-fab__text">WhatsApp</span>
+    </a>
+    <p class="copyright">&copy; 2026 Northline Journal. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
